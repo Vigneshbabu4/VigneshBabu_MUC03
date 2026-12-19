@@ -1,0 +1,3 @@
+                Model  Lines  Median seconds/line  Mean seconds/line  Assumed API fee INR/1000
+          llama3.2:3b    979             9.323404          48.190898                         0
+gemini-3.1-flash-lite    979             2.760925          40.769738                         0
